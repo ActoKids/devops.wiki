@@ -14,5 +14,8 @@
 
 **For More Info** https://docs.aws.amazon.com/AWSJavaScriptSDK/latest/AWS/CostExplorer.html#getCostAndUsage-property
 
-**Download code** https://github.com/ActoKids/devops/tree/dev/billing
+#Download code
+**Assume you have the keys and got Node.js downloaded**
+ https://github.com/ActoKids/devops/tree/dev/billing
+
 

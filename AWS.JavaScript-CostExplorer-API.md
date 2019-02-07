@@ -12,6 +12,7 @@
 * **Metrics** — (Array<String>) Valid values are AmortizedCost, BlendedCost, NetAmortizedCost, NetUnblendedCost, NormalizedUsageAmount, UnblendedCost, and UsageQuantity.
 * **GroupBy** — (Array<map>)
 
-For More Info -> https://docs.aws.amazon.com/AWSJavaScriptSDK/latest/AWS/CostExplorer.html#getCostAndUsage-property
+**For More Info** https://docs.aws.amazon.com/AWSJavaScriptSDK/latest/AWS/CostExplorer.html#getCostAndUsage-property
 
+**Download code** https://github.com/ActoKids/devops/tree/dev/billing
 

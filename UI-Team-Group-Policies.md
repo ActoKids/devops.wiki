@@ -20,34 +20,23 @@ Creating Policies on the JSON Tab
 An easy way to create a new policy is to import an existing managed policy within your account that has at least some of the permissions that you need. You can then customize the policy to match it to your new requirements.
 
 **Preferable way of creating a new policy is to use visual editor.**
-To use the visual editor to create a policy
 
-Start the Create Policy wizard by following the steps in Creating IAM Policies (Console).
+Link for creation of policies in AWS:
+https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_create.html
 
-On the Visual editor tab, choose Choose a service. Then choose an AWS service to add to the policy. You can use the search box at the top to limit the results in the list of services. You can choose only one service within a visual editor permission block. To grant access to more than one service, add multiple permission blocks by choosing Add additional permissions.
+To attach a policy to a group (console):
 
-Choose Select actions and then choose the actions to add to the policy. The visual editor shows the actions available in the service that you selected in the previous step.
+1.In the navigation pane, select Policies.
 
-You can choose actions in the following ways:
+2.In the list of policies, select the check box next to the name of the policy to attach. You can use the Filter menu and the search box to filter the list of policies.
 
-Use check boxes to select all actions for the service or all actions in one of the predefined Access level groups.
+3.Click Policy actions, then click Attach.
 
-Expand each of the Access level groups to choose individual actions.
+4.For Filter, choose All Types, then click Groups.
 
-Choose add actions to type a specific action or use wildcards (*) to specify multiple actions.
+5.Select the check box next to the name of the group to attach the policy to, then click Attach policy.
 
-By default, the policy that you are creating allows the actions that you choose. To deny the chosen actions instead, choose Switch to deny permissions. Because IAM denies by default, we recommend as a security best practice that you allow permissions to only those actions and resources that a user needs. This is sometimes called "whitelisting." You should create a JSON statement to deny permissions ("blacklisting") only if you want to override a permission separately allowed by another statement or policy. We recommend that you limit the number of deny permissions to a minimum because they can increase the difficulty of troubleshooting permissions.
+A way to test out the group policies is to use IAM Policy Simulator.
+To test out with policy simulator go to the group in IAM, select the group, click the Permission and select the  Simulate Policy in Actions.
+Image of IAM Policy Simulator:
 
-If the selected service and the actions that you selected in the previous steps do not support choosing specific resources, then All resources is selected for you. In that case, you cannot edit this section.
-
-If you chose one or more actions that support resource-level permissions, then the visual editor lists those resources. You can then choose Resources to specify resources for your policy.
-
-You can choose resources in the following ways:
-
-Choose Add ARN to provide the details about your resource. Instead of typing a value, you can also choose Any to provide permissions for any value for the specified setting. For example, if you selected the Amazon EC2 Read access level group, then the actions in your policy support the instance resource type. You must provide the Region, Account, and InstanceId values for your resource. If you provide your account ID but choose Any for the region and instance ID, then the policy grants permissions to any instance in your account.
-
-Choose Add ARN to specify resources by their Amazon Resource Name (ARN). You can include a wildcard (*) in any field of the ARN (between each pair of colons). For more information, see IAM JSON Policy Elements: Resource.
-
-Choose Any from the far right of the resource section to grant permissions to any resources of a particular type.
-
-Choose All resources to choose all resources for that service.

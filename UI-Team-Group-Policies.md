@@ -39,4 +39,4 @@ To attach a policy to a group (console):
 A way to test out the group policies is to use IAM Policy Simulator.
 To test out with policy simulator go to the group in IAM, select the group, click the Permission and select the  Simulate Policy in Actions.
 Image of IAM Policy Simulator:
-
+![](https://github.com/bmenaz/test/blob/master/UIpolicyCMTest.png)

@@ -3,6 +3,7 @@
 1. Install Terraform  - Hashicorp (https://www.hashicorp.com/products/terraform)
 2. Install Aws Cli (If not installed already) - (https://aws.amazon.com/cli/)
 3. Clone the script (dynamodb.tf & variables.tf) and in your favorite terminal navigate to the dir with the .tf files
+      - (example .tf file: https://github.com/ActoKids/devops/tree/dev/scripts/dynamodbterraform)
 4. Run these commands:
     -   aws configure        #enter your aws credentials (key and Id)
     -   terraform -version   #check installation

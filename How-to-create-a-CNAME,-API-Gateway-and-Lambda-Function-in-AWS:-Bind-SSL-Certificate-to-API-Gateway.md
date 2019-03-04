@@ -1,7 +1,7 @@
 # **Wiki**
-**1.  How to create a CNAME record in Route 53: [1](https://imgur.com/JY9n6cB)**
+**1.  How to create a CNAME record in Route 53: **
     NOTE: Click the Blue button AFTER the certificate has been issued in ACM
-
+[IMAGE 1](https://imgur.com/JY9n6cB)
 We want to upload a zip file containing all our lambda’s code, which in this case is just the index.js file. While this could be done by generating the zip file with a gulp script or manually, we can just get terraform to do this for us, by using the archive_file data source:
 
 data "archive_file" "lambda" {
@@ -20,7 +20,10 @@ resource "aws_lambda_function" "example_test_function" {
   publish = true
 }
 
-**2.  Configure API GW to use the CNAME + SSL certificate [2](https://imgur.com/094jXp0)**
+**2.  Configure API GW to use the CNAME + SSL certificate **
+
+[IMAGE 2](https://imgur.com/094jXp0)
+
 By using the source_code_hash property, Terraform can detect when the zip file has changed, and thus know whether to re-upload the function when you call terraform apply. We also need an IAM role for the function to run under. While the policy could be written inline, but I have found it more expressive to have a separate file for the role policy:
 
 resource "aws_iam_role" "example_api_role" {
@@ -70,7 +73,9 @@ resource "aws_api_gateway_method" "example_api_method" {
 }
 The aws_api_gateway_resource can be attached to other aws_api_gateway_resources rather than to the api root too, allowing for multi level routes. You can do this by changing the parent_id property to point to another aws_api_gateway_resource.id.
  
-**3.  Configure the API Gateway to point to Lambda [3](https://imgur.com/RRsv40u)**
+**3.  Configure the API Gateway to point to Lambda **
+
+[IMAGE 3](https://imgur.com/RRsv40u)
 
 **Now we need add an integration between the api and lambda:**
 

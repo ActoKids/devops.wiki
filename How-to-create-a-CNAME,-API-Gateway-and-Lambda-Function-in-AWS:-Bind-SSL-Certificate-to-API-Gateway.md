@@ -2,7 +2,7 @@
 
 1.	How to create a CNAME record in Route 53:
     
-![https://imgur.com/a/x0ZDYqt](https://imgur.com/a/x0ZDYqt)
+[1](https://imgur.com/JY9n6cB)
 
  
 NOTE: Click the Blue button AFTER the certificate has been issued in ACM

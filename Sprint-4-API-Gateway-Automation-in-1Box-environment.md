@@ -2,6 +2,10 @@
 1. Create CNAME in Route 53
 2. Configure API GW with SSL and CNAME
 3. Point API GW to Lambda function
+**Estimated Hours** - 7hours
+
+**Actual Hours** - 8hours
+
 
 ## Repo
 - https://github.com/ActoKids/devops/tree/dev/scripts/api-gw-1box
@@ -10,10 +14,6 @@
 - https://www.terraform.io/docs/providers/aws/r/route53_record.html
 - https://www.terraform.io/docs/providers/aws/r/api_gateway_integration.html
 - https://dev.to/frosnerd/deploying-an-http-api-on-aws-using-lambda-and-api-gateway-g61
-
-**Estimated Hours** - 7hours
-
-**Actual Hours** - 8hours
 
 ## Terraform resources
 - aws_route_53_record 

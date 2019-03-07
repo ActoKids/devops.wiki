@@ -14,3 +14,20 @@ You will be prompted to enter your AWS credentials(access key id and security ke
 AWS credentials gets saved the first time so next runs you can leave it empty.
 
 Link to the script: https://github.com/ActoKids/devops/blob/feature/betty-automation-ui-dev/scripts/ui-endpoints-automation-dev/s3-endpoint-dev-automation.sh
+
+JSON configuration file: 
+`{
+            "Comment": "UPSERT a record for the hosted zone www-dev.2edusite.com",
+            "Changes": [{
+            "Action": "UPSERT",
+                        "ResourceRecordSet": {
+                                    "Name": "www-dev.2edusite.com",
+                                    "Type": "A",
+				    "AliasTarget":{
+					    "HostedZoneId": "AX00000000",
+					    "DNSName": "bucketname.com.s3-website.us-east-2.amazonaws.com",
+					    "EvaluateTargetHealth": false
+				    }
+}
+	    }]
+}`

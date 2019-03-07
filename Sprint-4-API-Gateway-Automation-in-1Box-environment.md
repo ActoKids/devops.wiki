@@ -41,9 +41,5 @@ Assume you already have ...
 <img width="1440" alt="screen shot 2019-03-06 at 8 52 04 am" src="https://user-images.githubusercontent.com/34498187/53909326-50238f80-4006-11e9-85d7-66d7f549599d.png">
 <img width="1440" alt="screen shot 2019-03-06 at 8 52 13 am" src="https://user-images.githubusercontent.com/34498187/53909336-531e8000-4006-11e9-8ac5-9030ad94965e.png">
 
-
-## Bugs I got 
-
-
 ## Tested ny teammates
 - https://github.com/ActoKids/devops/pull/41 

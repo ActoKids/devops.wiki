@@ -1,7 +1,11 @@
 a. Register a domain name
+
 b. Host the website using a S3 Bucket
+
 c. Generate an SSL certification
+
 d. Set up DNS using Route53
+
 e. Integration of CloudFront for hosting
 
 The terraform code provides the required steps to fulfill the steps described above. It creates a S3 bucket matching the domain name. Then, it establishes an SSL certification. Once the certification is set, the AWS CloudFront and Route53 are used to host the website using the newly created SSL certification.

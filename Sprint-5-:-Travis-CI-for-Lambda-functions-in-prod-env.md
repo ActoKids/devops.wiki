@@ -1,7 +1,5 @@
-## Sprint 5 Travis CI for Lambda functions in prod env
-
 ### Tasks 
-- 
+- Create travis ci file deploys lambda functions
 - 
 - 
 

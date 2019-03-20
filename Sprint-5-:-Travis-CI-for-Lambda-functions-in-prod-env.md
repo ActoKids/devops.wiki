@@ -1,7 +1,6 @@
 ### Tasks 
-- Create travis ci file deploys lambda functions
-- 
-- 
+- Create Travis CI for prod environment.
+- Create different stages for all lambda functions.
 
 ### Travis file
 **Link :** https://github.com/ActoKids/api/blob/dev/.travis.yml

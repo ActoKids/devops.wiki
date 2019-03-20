@@ -14,3 +14,5 @@ Running Travis CI
 Passed all deployment in dev env 
 <img width="1440" alt="Screen Shot 2019-03-20 at 9 35 27 AM" src="https://user-images.githubusercontent.com/34498187/54702424-0e114800-4af4-11e9-9b8b-af1d9842f990.png">
 
+AWS Lambda functions successfully deployed via Travis pipeline
+<img width="1158" alt="Screen Shot 2019-03-20 at 2 31 13 PM" src="https://user-images.githubusercontent.com/34498187/54725562-c824a600-4b2c-11e9-91f5-f0301986c02f.png">

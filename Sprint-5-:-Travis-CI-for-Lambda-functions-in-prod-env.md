@@ -19,4 +19,4 @@ AWS Lambda functions successfully deployed via Travis pipeline
 
 **Bug I got**
 https://github.com/ActoKids/devops/issues/61
-Travis is very strict about indentations. I was not having indentation between white on: and branch:. 
+Yaml is very strict about indentations. I was not having indentation between white on: and branch:. 

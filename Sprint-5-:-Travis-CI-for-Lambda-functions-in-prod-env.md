@@ -3,7 +3,7 @@
 - Create different stages for all lambda functions.
 
 ### Travis file
-**Link :** https://github.com/ActoKids/api/blob/dev/.travis.yml
+**Link :** https://github.com/ActoKids/api/blob/prod/.travis.yml
  
 ### Tests
 **Link :* https://travis-ci.org/ActoKids/api/builds/508658057?utm_source=github_status&utm_medium=notification

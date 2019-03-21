@@ -10,6 +10,7 @@
 
 
 Passed all deployment in dev branch 
+<img width="1440" alt="devtest" src="https://user-images.githubusercontent.com/34498187/54730457-4b9ec100-4b46-11e9-86b8-31ece8d2d172.png">
 
 Passed all deployment in prod branch
 <img width="1428" alt="Screen Shot 2019-03-20 at 5 53 18 PM" src="https://user-images.githubusercontent.com/34498187/54728139-425b2780-4b39-11e9-855a-02261188abbd.png">
